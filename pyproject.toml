@@ -1,0 +1,12 @@
+[project]
+name = "agent-harness"
+version = "0.1.0"
+description = "Our own agent harness: the tool loop, a sandbox for the agent's code, and context compaction."
+requires-python = ">=3.11"
+dependencies = ["torch"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
